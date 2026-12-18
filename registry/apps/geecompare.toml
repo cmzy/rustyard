@@ -1,0 +1,14 @@
+name = "GeeCompare"
+repository = "https://github.com/cmzy/geecompare"
+description = "Compare and merge folders, text, tables, hex, pictures, documents and media in one native app."
+alternatives_to = [
+  { name = "beyond-compare", relation = "partial", notes = "Covers folder, text, table, hex and picture comparison and three-way merge. Free, but closed source like Beyond Compare." },
+  { name = "winmerge", relation = "partial", notes = "Covers folder and text comparison and merge, also on macOS and Linux. Closed source, unlike WinMerge." },
+  { name = "meld", relation = "partial", notes = "Covers folder and text comparison and three-way merge. Closed source, unlike Meld." },
+  { name = "kaleidoscope", relation = "partial", notes = "Covers text, folder and picture comparison, free, also on Windows and Linux. Closed source." },
+]
+category = "development"
+gui = true
+
+[packages]
+homebrew-cask = "cmzy/tap/geecompare"

@@ -1189,3 +1189,48 @@ name = "Laragon"
 commands = ["laragon"]
 apps = ["Laragon"]
 os = ["windows"]
+
+[[incumbent]]
+id = "sourcetree"
+name = "Sourcetree"
+apps = ["Sourcetree"]
+os = ["windows", "macos"]
+
+[[incumbent]]
+id = "gitkraken"
+name = "GitKraken"
+aliases = ["GitKraken Desktop"]
+commands = ["gitkraken"]
+apps = ["GitKraken", "GitKraken Desktop"]
+
+[[incumbent]]
+id = "fork"
+name = "Fork"
+aliases = ["Fork Git client"]
+apps = ["Fork"]
+os = ["windows", "macos"]
+
+[[incumbent]]
+id = "beyond-compare"
+name = "Beyond Compare"
+commands = ["bcompare"]
+apps = ["Beyond Compare"]
+
+[[incumbent]]
+id = "winmerge"
+name = "WinMerge"
+apps = ["WinMerge"]
+os = ["windows"]
+
+[[incumbent]]
+id = "meld"
+name = "Meld"
+commands = ["meld"]
+apps = ["Meld"]
+
+[[incumbent]]
+id = "kaleidoscope"
+name = "Kaleidoscope"
+commands = ["ksdiff"]
+apps = ["Kaleidoscope"]
+os = ["macos"]

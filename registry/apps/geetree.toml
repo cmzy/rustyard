@@ -1,0 +1,14 @@
+name = "GeeTree"
+repository = "https://github.com/cmzy/geetree"
+description = "A Git client rendered on the GPU, built for very large repositories: history, search, diff, merge and interactive rebase in one native app."
+alternatives_to = [
+  { name = "sourcetree", relation = "partial", notes = "Covers everyday Git work: history, staging, branches, merge, rebase and stash. Free, but closed source; keep Sourcetree if you need Mercurial." },
+  { name = "gitkraken", relation = "partial", notes = "Covers the commit graph, merge and interactive rebase, with no account. Closed source; no team features such as cloud workspaces." },
+  { name = "smartgit", relation = "partial", notes = "Covers the Git client, free for any use. Closed source; no SVN or Mercurial." },
+  { name = "fork", relation = "partial", notes = "Similar scope, free instead of paid, and also on Linux. Closed source." },
+]
+category = "development"
+gui = true
+
+[packages]
+homebrew-cask = "cmzy/tap/geetree"
